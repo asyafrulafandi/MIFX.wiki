@@ -2,6 +2,7 @@
    https://cloudcone.com/docs/article/how-to-install-docker-on-ubuntu-22-04-20-04/
    Create Stream and Logical Replication using this link
    https://agix.com.au/install-and-configure-postgresql-stream-replication/
+   
    note for this question i'm not have experience this task on production because currently i'm using cloud SQL as services.
 2. Daily Backup
        30 0 * * * mysqldump --all-databases -uroot -p -hlocalhost > /backups/$(date +%Y%m%d_databases.sql
